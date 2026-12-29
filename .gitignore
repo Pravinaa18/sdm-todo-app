@@ -1,0 +1,11 @@
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+node_modules/
