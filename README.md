@@ -106,8 +106,8 @@ No installation, dependencies or build commands are needed.
 
 ## Links
 
-- **GitHub Repository:** `https://github.com/your-username/SDM-Week2-TodoApp` *(replace with your repository URL)*
-- **Live Demo (GitHub Pages):** `https://your-username.github.io/SDM-Week2-TodoApp/` *(replace with your Pages URL)*
+- **GitHub Repository:** https://github.com/Pravinaa18/sdm-todo-app
+- **Live Demo (GitHub Pages):** https://pravinaa18.github.io/sdm-todo-app/
 
 ---
 
@@ -125,15 +125,15 @@ git add .
 # 3. Create a meaningful commit
 git commit -m "Add responsive Week 2 To-Do app with filters and LocalStorage"
 
-# 4. Create an empty repository named SDM-Week2-TodoApp on github.com, then connect it
+# 4. Connect your GitHub repository
 git branch -M main
-git remote add origin https://github.com/your-username/SDM-Week2-TodoApp.git
+git remote add origin https://github.com/Pravinaa18/sdm-todo-app.git
 
 # 5. Push to GitHub
 git push -u origin main
 ```
 
-> If you already cloned an empty repository from GitHub, skip `git init` and `git remote add origin` — just run `git add .`, `git commit -m "..."`, and `git push -u origin main`.
+> If you already cloned the repository from GitHub, skip `git init` and `git remote add origin` — just run `git add .`, `git commit -m "..."`, and `git push -u origin main`.
 
 ---
 
@@ -144,7 +144,7 @@ git push -u origin main
 3. Under **Build and deployment → Source**, select **Deploy from a branch**.
 4. Choose branch **`main`** and folder **`/ (root)`**, then click **Save**.
 5. Wait a minute and open the URL shown at the top of the Pages section:
-   `https://your-username.github.io/SDM-Week2-TodoApp/`
+   `https://pravinaa18.github.io/sdm-todo-app/`
 6. Paste that URL into the **Live Demo** section of this README.
 
 Because this project is plain HTML, CSS and JavaScript, GitHub Pages serves it directly with no build configuration.
